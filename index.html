@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URBEX ZONE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{padding:22px 7%;background:#181818;border-bottom:1px solid #333;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:bold}
+.logo span{color:#ff7028}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{min-height:440px;padding:100px 8%;background:linear-gradient(90deg,#000 5%,#0009),url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1400');background-size:cover;background-position:center}
+.hero h1{font-size:54px;margin:0 0 15px}
+.hero p{color:#ccc;font-size:18px}
+.btn{display:inline-block;background:#ff7028;padding:14px 24px;color:white;text-decoration:none;font-weight:bold;margin-top:15px}
+section{padding:45px 7%}
+h2{font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.place{background:#1d1d1d;border:1px solid #333}
+.place img{width:100%;height:170px;object-fit:cover}
+.place div{padding:16px}
+.place p{color:#aaa;font-size:14px}
+footer{padding:30px;text-align:center;color:#777;border-top:1px solid #333}
+max-width:600px{header{flex-direction:column;gap:15px}.hero h1{font-size:38px}nav a{margin:0 8px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">URBEX <span>ZONE</span></div>
+<nav>
+<a href="#home">Главная</a>
+<a href="#places">Объекты</a>
+<a href="#about">О проекте</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<h1>ИССЛЕДУЙ
+ЗАБЫТЫЙ МИР</h1>
+<p>Истории, фотографии и атмосфера заброшенных мест.</p>
+<a class="btn" href="#places">СМОТРЕТЬ ОБЪЕКТЫ</a>
+</div>
+<section id="places">
+<h2>ПОСЛЕДНИЕ МАТЕРИАЛЫ</h2>
+<div class="grid">
+<div class="place">
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600" alt="Заброшенная архитектура">
+<div><h3>Заброшенная архитектура</h3><p>Фотографии забытых зданий и сооружений.</p></div>
+</div>
+<div class="place">
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600" alt="Забытые места">
+<div><h3>Забытые места</h3><p>Атмосфера прошлого в фотографиях.</p></div>
+</div>
+<div class="place">
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600" alt="Индустриальный мир">
+<div><h3>Индустриальный мир</h3><p>Истории старой промышленной архитектуры.</p></div>
+</div>
+</div>
+</section>
+<section id="about">
+<h2>О URBEX ZONE</h2>
+<p>Платформа для любителей Urbex, фотографии и исследования истории заброшенной архитектуры.</p>
+</section>
+<footer>© 2026 URBEX ZONE</footer>
+</body>
+</html>
