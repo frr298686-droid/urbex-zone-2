@@ -112,8 +112,7 @@ if(match) count++;
 document.getElementById('empty').style.display=count===0?'block':'none';
 }
 document.getElementById('search').addEventListener('input',findObjects);
-</script>
-  document.querySelectorAll('.card').forEach(card => {
+document.querySelectorAll('.card').forEach(card => {
   card.style.cursor = 'pointer';
   card.addEventListener('click', () => {
     const title = card.querySelector('h3').textContent;
@@ -132,5 +131,6 @@ document.getElementById('search').addEventListener('input',findObjects);
     window.scrollTo(0,0);
   });
 });
+</script>
 </body>
 </html>
