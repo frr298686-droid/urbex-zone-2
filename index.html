@@ -113,5 +113,24 @@ document.getElementById('empty').style.display=count===0?'block':'none';
 }
 document.getElementById('search').addEventListener('input',findObjects);
 </script>
+  document.querySelectorAll('.card').forEach(card => {
+  card.style.cursor = 'pointer';
+  card.addEventListener('click', () => {
+    const title = card.querySelector('h3').textContent;
+    const category = card.querySelector('.tag').textContent;
+    const description = card.querySelector('p').textContent;
+    const photo = card.querySelector('img').src;
+
+    document.querySelector('main').innerHTML = `
+      <button onclick="location.reload()">← Назад к каталогу</button>
+      <h1>${title}</h1>
+      <p class="tag">${category}</p>
+      <img src="${photo}" style="width:100%;max-height:450px;object-fit:cover;border-radius:10px">
+      <h2>Об объекте</h2>
+      <p>${description}</p>
+    `;
+    window.scrollTo(0,0);
+  });
+});
 </body>
 </html>
