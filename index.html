@@ -20,6 +20,13 @@ button{background:#ff6b00;color:white;border:0;border-radius:7px;padding:0 24px;
 h2{font-size:22px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
 .card{background:#1b1b1b;border:1px solid #333;border-radius:10px;padding:20px}
+  .card img{
+width:100%;
+height:170px;
+object-fit:cover;
+border-radius:7px;
+margin-bottom:15px;
+}
 .card h3{margin-top:0}
 .tag{color:#ff6b00;font-size:12px;text-transform:uppercase}
 .card p{color:#aaa;line-height:1.5}
@@ -43,10 +50,33 @@ footer{text-align:center;color:#666;padding:35px}
 
 <h2>КАТАЛОГ ОБЪЕКТОВ</h2>
 <div class="grid" id="catalog">
-<div class="card" data-search="завод промышленность фабрика">
+  <div class="card" data-search="завод промышленность фабрика">
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=700" alt="Заброшенная архитектура">
 <div class="tag">Промышленность</div>
 <h3>Старый завод</h3>
-<p>Заброшенная промышленная архитектура и её история.</p>
+<p>Заброшенная промышленная архитектура.</p>
+</div>
+
+<div class="card" data-search="больница медицина госпиталь">
+<img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=700" alt="Заброшенное здание">
+<div class="tag">Медицина</div>
+<h3>Забытая больница</h3>
+<p>История старого медицинского учреждения.</p>
+</div>
+
+<div class="card" data-search="школа образование">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Старое здание">
+<div class="tag">Образование</div>
+<h3>Старая школа</h3>
+<p>Архитектура и воспоминания о прошлом.</p>
+</div>
+
+<div class="card" data-search="фотографии галерея urbex">
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700" alt="Атмосферный пейзаж">
+<div class="tag">Фотографии</div>
+<h3>Галерея Urbex</h3>
+<p>Атмосферные кадры забытых мест.</p>
+</div>
 </div>
 <div class="card" data-search="больница медицина госпиталь">
 <div class="tag">Медицина</div>
