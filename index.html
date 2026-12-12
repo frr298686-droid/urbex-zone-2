@@ -127,13 +127,25 @@ document.querySelectorAll('.card').forEach(card => {
     const photo = card.querySelector('img').src;
 
     document.querySelector('main').innerHTML = `
-      <button onclick="location.reload()">← Назад к каталогу</button>
-      <h1>${title}</h1>
-      <p class="tag">${category}</p>
-      <img src="${photo}" style="width:100%;max-height:450px;object-fit:cover;border-radius:10px">
-      <h2>Об объекте</h2>
-      <p>${description}</p>
-    `;
+  <button onclick="location.reload()">← Назад к каталогу</button>
+  <h1>${title}</h1>
+  <p class="tag">${category}</p>
+  <img src="${photo}" style="width:100%;max-height:450px;object-fit:cover;border-radius:10px">
+
+  <h2>Об объекте</h2>
+  <p>${description}</p>
+
+  ${title === 'Старый завод' ? `
+    <h2>Заводы Петрозаводска</h2>
+
+    <div class="card">
+      <img src="ССЫЛКА_НА_ОБЛОЖКУ_ОТЗ_2" alt="ОТЗ-2">
+      <div class="tag">Промышленность</div>
+      <h3>ОТЗ-2</h3>
+      <p>Вторая площадка Онежского тракторного завода.</p>
+    </div>
+  ` : ''}
+`;
     window.scrollTo(0,0);
   });
 });
